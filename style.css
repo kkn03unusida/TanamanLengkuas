@@ -1,0 +1,325 @@
+/* Reset dan Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lora', serif;
+    line-height: 1.6;
+    color: #3D2C4D;
+    background: linear-gradient(135deg, #F8F4FF 0%, #F0E8FF 50%, #E8DCFF 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    padding: 80px 0 60px;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    margin-bottom: 40px;
+    border-radius: 0 0 30px 30px;
+}
+
+.plant-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    font-weight: 700;
+    color: #6B46C1;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(107, 70, 193, 0.3);
+    letter-spacing: -1px;
+}
+
+.scientific-name {
+    font-size: 1.4rem;
+    color: #8B5CF6;
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.purple-line {
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, #8B5CF6, #A78BFA, #C4B5FD);
+    margin: 0 auto;
+    border-radius: 2px;
+    box-shadow: 0 2px 8px rgba(139, 92, 246, 0.4);
+}
+
+/* Content Sections */
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(107, 70, 193, 0.15);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(139, 92, 246, 0.25);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #6B46C1;
+    margin-bottom: 25px;
+    text-align: center;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, #8B5CF6, #A78BFA);
+    margin: 15px auto;
+    border-radius: 1px;
+}
+
+/* Image Section */
+.image-section {
+    margin-bottom: 20px;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.plant-image {
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(107, 70, 193, 0.2);
+    border: 4px solid rgba(139, 92, 246, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plant-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 45px rgba(139, 92, 246, 0.3);
+}
+
+/* Description */
+.description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #3D2C4D;
+    text-align: justify;
+    text-indent: 2em;
+}
+
+/* Benefits List */
+.benefits-list {
+    list-style: none;
+    padding: 0;
+}
+
+.benefits-list li {
+    padding: 12px 0;
+    padding-left: 40px;
+    position: relative;
+    font-size: 1.05rem;
+    color: #3D2C4D;
+    border-bottom: 1px solid rgba(139, 92, 246, 0.1);
+    transition: padding-left 0.3s ease;
+}
+
+.benefits-list li:last-child {
+    border-bottom: none;
+}
+
+.benefits-list li::before {
+    content: '🌸';
+    position: absolute;
+    left: 0;
+    top: 12px;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.benefits-list li:hover {
+    padding-left: 50px;
+    color: #6B46C1;
+}
+
+.benefits-list li:hover::before {
+    transform: scale(1.2);
+}
+
+/* Care Section */
+.care-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.care-item {
+    background: rgba(196, 181, 253, 0.3);
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 4px solid #8B5CF6;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.care-item:hover {
+    transform: translateY(-3px);
+    background: rgba(196, 181, 253, 0.5);
+}
+
+.care-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #6B46C1;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.care-item p {
+    font-size: 1rem;
+    color: #3D2C4D;
+    line-height: 1.6;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 60px 0 40px;
+    margin-top: 60px;
+}
+
+.footer-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #6B46C1;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero-section {
+        padding: 60px 0 40px;
+        margin-bottom: 30px;
+    }
+    
+    .plant-title {
+        font-size: 2.8rem;
+    }
+    
+    .scientific-name {
+        font-size: 1.2rem;
+    }
+    
+    .card {
+        padding: 25px;
+        border-radius: 15px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .plant-image {
+        height: 300px;
+    }
+    
+    .care-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .care-item {
+        padding: 20px;
+    }
+    
+    .benefits-list li {
+        padding-left: 35px;
+        font-size: 1rem;
+    }
+    
+    .description {
+        font-size: 1rem;
+        text-indent: 1.5em;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 40px 0 30px;
+    }
+    
+    .plant-title {
+        font-size: 2.2rem;
+    }
+    
+    .scientific-name {
+        font-size: 1.1rem;
+    }
+    
+    .card {
+        padding: 20px;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .plant-image {
+        height: 250px;
+    }
+    
+    .image-container {
+        padding: 10px;
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: white;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .plant-image {
+        box-shadow: none;
+    }
+}
